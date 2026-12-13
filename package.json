@@ -1,0 +1,50 @@
+{
+  "name": "better-auth-geofence",
+  "version": "0.1.0",
+  "description": "Better Auth plugin: block sign-up/sign-in from OFAC comprehensively sanctioned jurisdictions (HTTP 451). Free: Iran, North Korea, Cuba. Crimea and so-called DNR/LNR via the region feed: https://tensorust.com/geofence",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "docs",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "better-auth",
+    "better-auth-plugin",
+    "ofac",
+    "sanctions",
+    "geofence",
+    "geoblock",
+    "crimea",
+    "compliance"
+  ],
+  "homepage": "https://tensorust.com/geofence",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mattbusel/better-auth-geofence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mattbusel/better-auth-geofence/issues"
+  },
+  "author": "Tensorust LLC",
+  "license": "MIT",
+  "dependencies": {
+    "ofac-geofence": "^0.1.0"
+  },
+  "peerDependencies": {
+    "better-auth": ">=1.4.0",
+    "@better-auth/core": ">=1.4.0"
+  },
+  "devDependencies": {
+    "better-auth": "1.7.30"
+  }
+}
